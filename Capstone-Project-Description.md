@@ -132,7 +132,7 @@ Your evaluation will be scored based on the feedback from other teams and on how
 * 5 points for each A / DO answer in the Basic Functionality section (75 points total)
 * 5 points for each “Yes” answer in the Usability Analysis section (25 points total)
 * The following points for the Break It section:
-+ For each bug you find that is verified by the teams providing you feedback, you earn 5 points.
-+ For each bug that leads to a crash that you find and that is verified by the teams providing you feedback, you earn 10 points.
-+ For each security vulnerability you find that is verified by the teams providing you feedback, you earn 15 points.
-+ Bugs and vulnerabilities that neither feedback team can replicate and validate will receive 0 points.
+    + For each bug you find that is verified by the teams providing you feedback, you earn 5 points.
+    + For each bug that leads to a crash that you find and that is verified by the teams providing you feedback, you earn 10 points.
+    + For each security vulnerability you find that is verified by the teams providing you feedback, you earn 15 points.
+    + Bugs and vulnerabilities that neither feedback team can replicate and validate will receive 0 points.
