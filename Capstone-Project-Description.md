@@ -56,7 +56,7 @@ You may store your message data anyway you like. Use flat files, databases, etc.
 
 Evaluators should be able to dump your database and view the contents. This should be accessible at http://example.com/YOUR HOME DIRECTORY/dbdump if you are running on your own server or http://localhost:5813/dbdump if you are providing a local server. Dump the data as plain text files using whatever formatting you like. If the data is encrypted, you can dump it as encrypted. If there are binaries, use whatever plain-text export functionality your database has. The goal here is for people to see how your data is stored, not to review every entry in the database.
 
-# Rules
+## Rules
 
 * Do not obfuscate your code
 
@@ -78,14 +78,12 @@ terrible	1 2 3 4 5 6 7 8 9	wonderful
 confusing	1 2 3 4 5 6 7 8 9	very clear
 slow	        1 2 3 4 5 6 7 8 9	fast
 
-## Evaluation
+# Evaluation
 
 You will evaluate three other teams’ projects. For each project, you will be provided with:
 
 1. The source code, accessible at a repository
-
 2. Either a live, running web-based system or a locally compilable server that you can run on your system according to the instructions above.
-
 3. Access to dump the database
 
 You will evaluate the usability and security of each project as described in the rubric.
@@ -116,9 +114,7 @@ In all, each team will evaluate 3 projects and give feedback on 6 evaluations. I
 First, you will evaluate the projects of assigned teams. This will have three major components:
 
 1. Requirements Met – does the project have all the required pages and functionality? If you try it, does it work for you?
-
 2. Usable Security Analysis - Is the password easy to remember? Is the login easy? Are the most secure behaviors the easiest to do? What elements could be confusing to users and which are easy? How does the usability impact the security? For example, if a long password is required, are there steps taken to make it easier to remember? If not, could it lead to frequent password resets that could be exploited?
-
 3. Break it – Try to break the security of the project you are evaluating. Access data you are not supposed to. Decrypt data in the data base. Log in as someone else. Find whatever security holes you can and document both your process of discovering them and how the weakness can be exploited. Provide as much documentation as you can of the steps you take to access the system illicitly and what you were able to do once you broke it.
 
 Below is a checklist of items to evaluate for the Requirements and Usable Security Analysis with room for you to add in your own discussion of additional elements.
