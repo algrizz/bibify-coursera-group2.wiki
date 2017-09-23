@@ -12,11 +12,11 @@ This wiki will help us organize ourselves and capture the work that is needed to
 
 ## Project Definition
 
-It can be found in https://www.coursera.org/learn/cyber-security-capstone/supplement/Rx1Cv/capstone-project-description and will be copied in https://github.com/algrizz/bibify-coursera-group2/wiki/Capstone-Project-Description
+It can be found in [the coursera page](https://www.coursera.org/learn/cyber-security-capstone/supplement/Rx1Cv/capstone-project-description) and will be copied in [Wiki Project Description](https://github.com/algrizz/bibify-coursera-group2/wiki/Capstone-Project-Description)
 
 ## Work pages for the Project sub-systems
 
-* https://github.com/algrizz/bibify-coursera-group2/wiki/UI-UX-Design
+* [UI/UX Design](https://github.com/algrizz/bibify-coursera-group2/wiki/UI-UX-Design)
 * [insert link to the Front-End logic and validations]
 * [insert link to the Back-End logic and validations]
 * [insert link to the DB management]
