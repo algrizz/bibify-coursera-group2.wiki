@@ -12,7 +12,7 @@ This wiki will help us organize ourselves and capture the work that is needed to
 
 ## Project Definition
 
-It can be found in https://www.coursera.org/learn/cyber-security-capstone/supplement/Rx1Cv/capstone-project-description and will be copied in [insert internal wiki link]
+It can be found in https://www.coursera.org/learn/cyber-security-capstone/supplement/Rx1Cv/capstone-project-description and will be copied in https://github.com/algrizz/bibify-coursera-group2/wiki/Capstone-Project-Description
 
 ## Work pages for the Project sub-systems
 
