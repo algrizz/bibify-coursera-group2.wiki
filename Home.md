@@ -16,8 +16,8 @@ It can be found in https://www.coursera.org/learn/cyber-security-capstone/supple
 
 ## Work pages for the Project sub-systems
 
-[insert link to the UI]
-[insert link to the Front-End logic and validations]
-[insert link to the Back-End logic and validations]
-[insert link to the DB management]
+* [insert link to the UI]
+* [insert link to the Front-End logic and validations]
+* [insert link to the Back-End logic and validations]
+* [insert link to the DB management]
 
