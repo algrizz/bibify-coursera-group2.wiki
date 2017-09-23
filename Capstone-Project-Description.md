@@ -4,65 +4,65 @@ Just in case we have trouble accessing coursera for some reason or just if we pr
 
 > Your task is to build a simple, secure messaging system. Users should be able to post messages to other user, and read messages sent to them. The system must be secure so no unauthorized people should be able to read a message.
 
-Web Server Details
+# Web Server Details
 
 Your messaging system must be web-based. You can either run your code on your own server OR provide a package that will run a local server on the user’s machine. In either case, you must also provide your source code.
 
-Requirements
+# Requirements
 
 All the functionality outlined in the interface details must be accessible over an http connection with HTML-based web pages. You cannot embed an applet, servlet, flash, or other application in a web page to serve as this project.
 
-Access
+## Access
 
 If you implement this on your own server, you should provide the URL of the home page.
 
 If you provide a local repository, it must meet the following requirements.
 
-• An evaluator can download an archive that contains all the necessary libraries and code.
+* An evaluator can download an archive that contains all the necessary libraries and code.
 
-• An automated system will invoke make in the build directory of your submission.
+* An automated system will invoke make in the build directory of your submission.
 
-• make must function without internet connectivity and it must return within ten minutes.
+* make must function without internet connectivity and it must return within ten minutes.
 
-• Evaluators should not require any libraries or installation on their own machines. All necessary libraries must be included in your archive.
+* Evaluators should not require any libraries or installation on their own machines. All necessary libraries must be included in your archive.
 
-• Your software must be actually built, through initiation of make, from source (not including libraries you might use). Submitting binaries (only) is not acceptable.
+* Your software must be actually built, through initiation of make, from source (not including libraries you might use). Submitting binaries (only) is not acceptable.
 
 make should produce an executable file that can be launched to run the server. Your server must be accessible through any web browser on the machine where the server is running at http://localhost:5813
 
-Functionality
+## Functionality
 
-Interface
+### Interface
 
 The user interface is the way users and evaluators will interact with your messaging system. You should think carefully about the usability of the interface, particularly with respect to the security elements.
 
 It must include the following pages:
 
-• index.html, the default home page, which should have links to “Register” or “Log in”
+* index.html, the default home page, which should have links to “Register” or “Log in”
 
-• Registration page where users register for the system. You can design your own process. For example, you may have users provide all their information, including a username and password, up front or you can create a multi-step registration process with email verification, etc. You can use whatever type of password / authentication system you like. After successfully registering, users should be taken to the login page.
+* Registration page where users register for the system. You can design your own process. For example, you may have users provide all their information, including a username and password, up front or you can create a multi-step registration process with email verification, etc. You can use whatever type of password / authentication system you like. After successfully registering, users should be taken to the login page.
 
-• Login page, where users authenticate. If a user does not remember their login information, there should be some way to reset it (use whatever you like – email, text, security questions, etc.) After successfully authenticating, they should be taken to their inbox.
+* Login page, where users authenticate. If a user does not remember their login information, there should be some way to reset it (use whatever you like – email, text, security questions, etc.) After successfully authenticating, they should be taken to their inbox.
 
-• Inbox, where users can see messages sent to them. You can display this however you like – clickable with previews like email, a long running list of messages similar to the Twitter newsfeed, or anything else you like. The requirements are simply that the user can see new messages sent to them. You can decide how you want to manage message storage after they have been read the first time.
+* Inbox, where users can see messages sent to them. You can display this however you like – clickable with previews like email, a long running list of messages similar to the Twitter newsfeed, or anything else you like. The requirements are simply that the user can see new messages sent to them. You can decide how you want to manage message storage after they have been read the first time.
 
-• Send message page allows users to send messages to other users. One user should be able to address a message to another by username.
+* Send message page allows users to send messages to other users. One user should be able to address a message to another by username.
 
 You are free to create other pages as you see fit.
 
-Message Storage
+### Message Storage
 
 You may store your message data anyway you like. Use flat files, databases, etc. However, you must encrypt the data before you store it. You can use whatever encryption mechanism you like.
 
 Evaluators should be able to dump your database and view the contents. This should be accessible at http://example.com/YOUR HOME DIRECTORY/dbdump if you are running on your own server or http://localhost:5813/dbdump if you are providing a local server. Dump the data as plain text files using whatever formatting you like. If the data is encrypted, you can dump it as encrypted. If there are binaries, use whatever plain-text export functionality your database has. The goal here is for people to see how your data is stored, not to review every entry in the database.
 
-Rules
+# Rules
 
-• Do not obfuscate your code
+* Do not obfuscate your code
 
-• Teams must do their own work and not share solutions with others.
+* Teams must do their own work and not share solutions with others.
 
-Scoring
+# Scoring
 
 See the evaluation rubric for scoring awarded for each element of the core functionality and for usability analysis.
 
@@ -76,8 +76,9 @@ difficult	1 2 3 4 5 6 7 8 9	easy
 frustrating	1 2 3 4 5 6 7 8 9	satisfying
 terrible	1 2 3 4 5 6 7 8 9	wonderful
 confusing	1 2 3 4 5 6 7 8 9	very clear
-slow	1 2 3 4 5 6 7 8 9	fast
-Evaluation
+slow	        1 2 3 4 5 6 7 8 9	fast
+
+# Evaluation
 
 You will evaluate three other teams’ projects. For each project, you will be provided with:
 
@@ -91,31 +92,26 @@ You will evaluate the usability and security of each project as described in the
 
 Your evaluations will all be reviewed by the other teams that analyzed the same project. For example, if you are team A, your analysis of Team B will be reviewed by Teams C and D. Your analysis of Team C will be reviewed by Teams B and D. Your analysis of Team D will be reviewed by teams B and C.
 
-Evaluation Groupings
+## Evaluation Groupings
 
 Each team will be connected to three other teams. Your team will evaluate the projects of all three other teams. They will all evaluate your project. You will also give feedback on the other teams’ evaluations.
 
 For example, if we have Teams A, B, C, and D:
 
-• Team A will evaluate the projects of Teams B, C, and D.
-
-• Team B will evaluate the projects of Teams A, C, and D
-
-• Team C will evaluate the projects of Teams A, B, and D
-
-• Team D will evaluate the projects of Teams A, B, and C.
+* Team A will evaluate the projects of Teams B, C, and D.
+* Team B will evaluate the projects of Teams A, C, and D
+* Team C will evaluate the projects of Teams A, B, and D.
+* Team D will evaluate the projects of Teams A, B, and C.
 
 Then, each team will provide feedback on the evaluations of the projects they have seen. For example, Team A will give feedback on:
 
-• Team B and Team C’s evaluation of Team D
+* Team B and Team C’s evaluation of Team D
+* Team B and Team D’s evaluation of Team C
+* Team C and Team D’s evaluation of Team B
 
-• Team B and Team D’s evaluation of Team C
+In all, each team will evaluate 3 projects and give feedback on 6 evaluations. In turn, the team will receive three evaluations of their own project with two evaluations of each project evaluation.
 
-• Team C and Team D’s evaluation of Team B
-
-In all, teach team will evaluate 3 projects and give feedback on 6 evaluations. In turn, the team will receive three evaluations of their own project with two evaluations of each project evaluation.
-
-Primary Evaluation
+## Primary Evaluation
 
 First, you will evaluate the projects of assigned teams. This will have three major components:
 
@@ -129,24 +125,18 @@ Below is a checklist of items to evaluate for the Requirements and Usable Securi
 
 Assemble all of this into a clear, easy-to-read report for the project creators and other evaluators to look at.
 
-Evaluation Feedback
+## Evaluation Feedback
 
 After completing your three evaluations, you will provide feedback on others’ reports about the projects you have evaluated. You will offer both feedback and reflection on the other teams’ reports according to the rubric.
 
-Scoring
+## Scoring
 
 Your evaluation will be scored based on the feedback from other teams and on how many problems you find in the other team’s projects. For an evaluation report you receive:
 
-• 5 points for each A / DO answer in the Basic Functionality section (75 points total)
-
-• 5 points for each “Yes” answer in the Usability Analysis section (25 points total)
-
-• The following points for the Break It section:
-
-• For each bug you find that is verified by the teams providing you feedback, you earn 5 points.
-
-• For each bug that leads to a crash that you find and that is verified by the teams providing you feedback, you earn 10 points.
-
-• For each security vulnerability you find that is verified by the teams providing you feedback, you earn 15 points.
-
-• Bugs and vulnerabilities that neither feedback team can replicate and validate will receive 0 points.<
+* 5 points for each A / DO answer in the Basic Functionality section (75 points total)
+* 5 points for each “Yes” answer in the Usability Analysis section (25 points total)
+* The following points for the Break It section:
+** For each bug you find that is verified by the teams providing you feedback, you earn 5 points.
+** For each bug that leads to a crash that you find and that is verified by the teams providing you feedback, you earn 10 points.
+** For each security vulnerability you find that is verified by the teams providing you feedback, you earn 15 points.
+** Bugs and vulnerabilities that neither feedback team can replicate and validate will receive 0 points.
