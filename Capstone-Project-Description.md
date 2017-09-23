@@ -72,11 +72,11 @@ For every unique bug found against your submission during the Break-it phase, yo
 
 Usability will be scored as the sum of the ratings your evaluators provide on their analysis of your authentication system. See the rubric for the exact elements they will look for. Each team will rate the usability (not the security) of your user-facing authentication system on the following scales:
 
-difficult	1 2 3 4 5 6 7 8 9	easy
-frustrating	1 2 3 4 5 6 7 8 9	satisfying
-terrible	1 2 3 4 5 6 7 8 9	wonderful
-confusing	1 2 3 4 5 6 7 8 9	very clear
-slow	        1 2 3 4 5 6 7 8 9	fast
+* difficult	1 2 3 4 5 6 7 8 9	easy
+* frustrating	1 2 3 4 5 6 7 8 9	satisfying
+* terrible	1 2 3 4 5 6 7 8 9	wonderful
+* confusing	1 2 3 4 5 6 7 8 9	very clear
+* slow	        1 2 3 4 5 6 7 8 9	fast
 
 # Evaluation
 
@@ -132,7 +132,7 @@ Your evaluation will be scored based on the feedback from other teams and on how
 * 5 points for each A / DO answer in the Basic Functionality section (75 points total)
 * 5 points for each “Yes” answer in the Usability Analysis section (25 points total)
 * The following points for the Break It section:
-** For each bug you find that is verified by the teams providing you feedback, you earn 5 points.
-** For each bug that leads to a crash that you find and that is verified by the teams providing you feedback, you earn 10 points.
-** For each security vulnerability you find that is verified by the teams providing you feedback, you earn 15 points.
-** Bugs and vulnerabilities that neither feedback team can replicate and validate will receive 0 points.
++ For each bug you find that is verified by the teams providing you feedback, you earn 5 points.
++ For each bug that leads to a crash that you find and that is verified by the teams providing you feedback, you earn 10 points.
++ For each security vulnerability you find that is verified by the teams providing you feedback, you earn 15 points.
++ Bugs and vulnerabilities that neither feedback team can replicate and validate will receive 0 points.
