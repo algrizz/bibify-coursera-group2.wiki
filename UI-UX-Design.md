@@ -9,6 +9,7 @@ This page will try to capture the overall flow in terms of user interaction with
     + Registration procedure should be as simple as possible without compromising security
 * As an existing user, I would like to sign into the system using my existing credentials
     + Two-step verification is not a must, but if implemented, it should be as fast as possible
+* As an existing user, I need to be able to recover my password if I forget it
 * As a logged in user, the links to register/sign-in should no longer be visible
     + They can be replaced by the link to the user's profile, e.g.
 
@@ -25,6 +26,10 @@ This page will try to capture the overall flow in terms of user interaction with
         - (We could) Add an additional delay of ~ 20 seconds for the 3rd to 5th attempt
         - (We could) Block the account after the 3rd or 5th login attempt, requiring a password reset to reactivate
 
+* An attacker tries to reset the user's password to gain access to his account
+    + The password reset should be confirmed by following the link in the mail (or other mechanism)
+    + (We could) if we have a two-factor authentication, request a code to confirm the password reset comes from a valid source
+
 * Attacker tries to register using an existing username to overwrite the password
     + A check should be performed to avoid this from happening
 
@@ -38,3 +43,47 @@ This page will try to capture the overall flow in terms of user interaction with
 # Messaging
 
 ## Requirements
+
+* As a not signed-in user, I should not be able to see any messages
+    + (We could) Implement public messages (something like open-letters) so they appear even for not logged-in users
+        - (We could) to avoid bloating the main board, this public messages should be limited to N per day per user
+
+* As a not signed-in user, I should not be able send messages (neither public nor private)
+
+* As a signed-in user, I should be able to see messages addressed to (or sent by) me
+    + (We could) Implement a nav-bar to filter messages as public, sent, received
+
+* As a signed-in user, I should be able to send a message to other user
+    + (We could) Add a configuration parameter to the user's profile where he can select if he wants to accept messages from everyone or just from people in their agendas (this would mean implementing and storing agendas, which might be too much for the time we have)
+
+## Possible vulnerabilities
+
+* An attacker, not logged-in tries to read/send messages
+    + A check should be performed to only allow signed-in users to request read/send messages 
+        - (We could) Add a parameter in the cookie to give attackers something to lose time on trying to modify the logged-in status in the cookie just to see it makes no difference because it is not used by the server :)
+
+* An attacker, logged-in, tries to read messages from other user
+    + The check to retrieve the messages should check username against session ID and confirm the match so this can't happen
+
+* An attacker, logged-in, tries to send a message as other user
+    + Same as above
+
+* (Optional) If we implement agendas, an attacker, not in the user's agenda, tries to send a message to the user, which doesn't accept messages from other users not in his agenda.
+    + An additional check should be performed to first validate the ID of the sender and then check it is in the recipient agenda  
+
+## Mock-ups / Lines of thought
+
+# Others
+
+## Requirements
+* We should provide a Privacy Policy and Terms and Conditions both during registration and easily accessible at the website (e. g. in the footer)
+
+## (Optional) Additional Features
+
+* As a user, I would like to see the messages sent from the same contact grouped as a conversation
+* As a user, I'd like to be notified when a message is sent to me
+
+
+
+
+
