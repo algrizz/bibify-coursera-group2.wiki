@@ -8,11 +8,11 @@ Just in case we have trouble accessing coursera for some reason or just if we pr
 
 Your messaging system must be web-based. You can either run your code on your own server OR provide a package that will run a local server on the user’s machine. In either case, you must also provide your source code.
 
-# Requirements
+## Requirements
 
 All the functionality outlined in the interface details must be accessible over an http connection with HTML-based web pages. You cannot embed an applet, servlet, flash, or other application in a web page to serve as this project.
 
-## Access
+### Access
 
 If you implement this on your own server, you should provide the URL of the home page.
 
@@ -30,9 +30,9 @@ If you provide a local repository, it must meet the following requirements.
 
 make should produce an executable file that can be launched to run the server. Your server must be accessible through any web browser on the machine where the server is running at http://localhost:5813
 
-## Functionality
+### Functionality
 
-### Interface
+#### Interface
 
 The user interface is the way users and evaluators will interact with your messaging system. You should think carefully about the usability of the interface, particularly with respect to the security elements.
 
@@ -50,7 +50,7 @@ It must include the following pages:
 
 You are free to create other pages as you see fit.
 
-### Message Storage
+#### Message Storage
 
 You may store your message data anyway you like. Use flat files, databases, etc. However, you must encrypt the data before you store it. You can use whatever encryption mechanism you like.
 
@@ -62,7 +62,7 @@ Evaluators should be able to dump your database and view the contents. This shou
 
 * Teams must do their own work and not share solutions with others.
 
-# Scoring
+## Scoring
 
 See the evaluation rubric for scoring awarded for each element of the core functionality and for usability analysis.
 
@@ -78,7 +78,7 @@ terrible	1 2 3 4 5 6 7 8 9	wonderful
 confusing	1 2 3 4 5 6 7 8 9	very clear
 slow	        1 2 3 4 5 6 7 8 9	fast
 
-# Evaluation
+## Evaluation
 
 You will evaluate three other teams’ projects. For each project, you will be provided with:
 
