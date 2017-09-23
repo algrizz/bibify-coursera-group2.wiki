@@ -1,10 +1,8 @@
 This page will try to capture the overall flow in terms of user interaction with the application and where the possible vulnerabilities can arise so they can be addressed by the design of the underlying functionality.
 
-# Overall app behavior
+# Sign-in/Sign-up
 
-## Sign-in/Sign-up
-
-### Requirements 
+## Requirements 
 
 * As a new user, I would like to register in the system so I can start sending messages
     + The register button/link should be easily visible from the landing page
@@ -14,7 +12,7 @@ This page will try to capture the overall flow in terms of user interaction with
 * As a logged in user, the links to register/sign-in should no longer be visible
     + They can be replaced by the link to the user's profile, e.g.
 
-### Possible vulnerabilities
+## Possible vulnerabilities
 
 * Attacker tries to breach a user's password
     + Passwords should be checked to avoid weak passwords
@@ -35,4 +33,8 @@ This page will try to capture the overall flow in terms of user interaction with
         - The same delay should be implemented as for sign-ins but  based on this session token
         - (We could) add additional delays based on the IP address 
 
-### Mock-ups / Lines of thought
+## Mock-ups / Lines of thought
+
+# Messaging
+
+## Requirements
