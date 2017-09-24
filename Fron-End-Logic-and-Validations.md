@@ -49,7 +49,7 @@ More specifically, the UI will determine the interactions that can be triggered 
 ## As an authenticated user I should not be able to read sent or received messages from other users 
 
 ## Received messages from the Server will be sanitized to discard any possible XSS attack
-* Encoding the message fields should be a good way to do this
+* Encoding the message fields should be a good way to do this, refer to [prevent XSS](https://www.ibm.com/developerworks/library/se-prevent/)
 
 ## (Optional) As an authenticated user I should be able to filter received and sent messages
 * Filter by date
