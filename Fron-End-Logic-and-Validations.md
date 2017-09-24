@@ -34,39 +34,39 @@ More specifically, the UI will determine the interactions that can be triggered 
 # Read Messages
 
 ## As a non-authenticated user I should not be able to read any messages
-    + (optional) if public messages are implemented this user should be able to read messages sent to public
+* (optional) if public messages are implemented this user should be able to read messages sent to public
 
 ## As an authenticated user I should be able to read messages addressed to myself
-    + When in the received tab, the messages addressed to the user will be retrieved from the database using a GET request to the server
-    + (optional) There should be a limit of messages per page, implementing arrows and page numbers, e.g. << 1 **2** 3 >>
-    + (optional) There should be a selector to choose between showing 10, 25 or 50 messages per page
+* When in the received tab, the messages addressed to the user will be retrieved from the database using a GET request to the server
+* (optional) There should be a limit of messages per page, implementing arrows and page numbers, e.g. << 1 **2** 3 >>
+* (optional) There should be a selector to choose between showing 10, 25 or 50 messages per page
 
 ## As an authenticated user I should be able to read messages I sent to other users 
-    + When in the sent tab, the messages sent from user will be retrieved from the database using a GET request to the server
-    + (optional) There should be a limit of messages per page, implementing arrows and page numbers, e.g. << 1 **2** 3 >>
-    + (optional) There should be a selector to choose between showing 10, 25 or 50 messages per page
+* When in the sent tab, the messages sent from user will be retrieved from the database using a GET request to the server
+* (optional) There should be a limit of messages per page, implementing arrows and page numbers, e.g. << 1 **2** 3 >>
+* (optional) There should be a selector to choose between showing 10, 25 or 50 messages per page
 
 ## As an authenticated user I should not be able to read sent or received messages from other users 
 
 ## Received messages from the Server will be sanitized to discard any possible XSS attack
-    + Encoding the message fields should be a good way to do this
+* Encoding the message fields should be a good way to do this
 
 ## (Optional) As an authenticated user I should be able to filter received and sent messages
-    + Filter by date
-    + Filter by recipient (for sent messages)
-    + Filter by sender (for received messages)
-    + All filter values should be sanitized to avoid SQL injection and XSS attacks
+* Filter by date
+* Filter by recipient (for sent messages)
+* Filter by sender (for received messages)
+* All filter values should be sanitized to avoid SQL injection and XSS attacks
 
 # Send Messages
 
 ## As a non-authenticated user, I should not be able to send messages
-    + The front-end logic will not show the writing dialog
+* The front-end logic will not show the writing dialog
 
 ## As an authenticated user, I should be able to write a new message
-    + It should be accessible through a write new message button or through a reply button on a given message
-    + A prompt to the new message dialog should appear when clicking on the button
-        - The logic should automatically populate the from field and make it not editable
-        - If the new message is prompted by clicking on the reply message, the logic should automatically populate the recipient field and the subject, as RE: (original subject)
-    + Input sanitization should be applied to the message before sending it to the server to avoid script injection
-    + A send button should be present
-        - When clicked, the contents of the message will be sent to the server using a POST request
+* It should be accessible through a write new message button or through a reply button on a given message
+* A prompt to the new message dialog should appear when clicking on the button
+    + The logic should automatically populate the from field and make it not editable
+    + If the new message is prompted by clicking on the reply message, the logic should automatically populate the recipient field and the subject, as RE: (original subject)
+* Input sanitization should be applied to the message before sending it to the server to avoid script injection
+* A send button should be present
+    + When clicked, the contents of the message will be sent to the server using a POST request
