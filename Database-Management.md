@@ -11,8 +11,8 @@ We need to be able to store personal information about the user, possibly storin
 
 # Passwords
 We can decide if we want to store passwords in the same table as users or on a separate one. Anyway, passwords shouldn't be stored in plain text. At the very least, we should hash them using salt, so we would store id; salt; hash(pwd + salt).
-    + We could use SHA-256 or SHA-512 to hash the password
-    + (Optional) We could add pepper to the hashing so we do e.g. hash(pepper + pwd + salt)
+* We could use SHA-256 or SHA-512 to hash the password
+* (Optional) We could add pepper to the hashing so we do e.g. hash(pepper + pwd + salt)
 
 # Session IDs
 
