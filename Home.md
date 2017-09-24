@@ -17,7 +17,7 @@ It can be found in [the coursera page](https://www.coursera.org/learn/cyber-secu
 ## Work pages for the Project sub-systems
 
 * [UI/UX Design](https://github.com/algrizz/bibify-coursera-group2/wiki/UI-UX-Design)
-* [insert link to the Front-End logic and validations]
+* [Front-End logic and validations](https://github.com/algrizz/bibify-coursera-group2/wiki/Fron-End-Logic-and-Validations)
 * [insert link to the Back-End logic and validations]
 * [Database Management](https://github.com/algrizz/bibify-coursera-group2/wiki/Database-Management)
 
