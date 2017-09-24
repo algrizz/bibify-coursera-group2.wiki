@@ -7,8 +7,8 @@ This wiki will help us organize ourselves and capture the work that is needed to
 * Alejandro Acosta; skills: Python; skype: aacosta@outlook.com; e-mail: aacosta@rocketmail.com
 * NK; skills: Python, C++; 
 * Alberto Perez; skills: Javascript, C, Python; skype: alberto.ieee; e-mail: alberto.perez@ieee.org
-* Troy Sandblom; skills: Python;
-* Ahmed Hossam Fadl; skills: Python, C++, C#;
+* Troy Sandblom; skills: Python; email: troyzilla@rocketmail.com
+* Ahmed Hossam Fadl; skills: Python, C++, C#; email: ahmed.h.fadl@gmail.com
 
 ## Project Definition
 
