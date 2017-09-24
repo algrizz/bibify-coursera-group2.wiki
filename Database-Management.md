@@ -2,12 +2,12 @@ The database will need to store users, passwords, sessions and messages
 
 # Users
 We need to be able to store personal information about the user, possibly storing
-    + username
-    + email
-    + first name(s)
-    + last name(s)
-    + gender
-    + birthday
+* username
+* email
+* first name(s)
+* last name(s)
+* gender
+* birthday
 
 # Passwords
 We can decide if we want to store passwords in the same table as users or on a separate one. Anyway, passwords shouldn't be stored in plain text. At the very least, we should hash them using salt, so we would store id; salt; hash(pwd + salt).
