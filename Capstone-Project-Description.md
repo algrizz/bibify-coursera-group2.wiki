@@ -72,11 +72,13 @@ For every unique bug found against your submission during the Break-it phase, yo
 
 Usability will be scored as the sum of the ratings your evaluators provide on their analysis of your authentication system. See the rubric for the exact elements they will look for. Each team will rate the usability (not the security) of your user-facing authentication system on the following scales:
 
-difficult | 1 2 3 4 5 6 7 8 9 | easy
-frustrating | 1 2 3 4 5 6 7 8 9 | satisfying
-terrible | 1 2 3 4 5 6 7 8 9 | wonderful
-confusing| 1 2 3 4 5 6 7 8 9 | very clear
-slow | 1 2 3 4 5 6 7 8 9 | fast
+|  |  |  |
+| ----------|-------------------|-------|
+| difficult | 1 2 3 4 5 6 7 8 9 | easy |
+| frustrating | 1 2 3 4 5 6 7 8 9 | satisfying |
+| terrible | 1 2 3 4 5 6 7 8 9 | wonderful |
+| confusing| 1 2 3 4 5 6 7 8 9 | very clear |
+| slow | 1 2 3 4 5 6 7 8 9 | fast |
 
 # Evaluation
 
