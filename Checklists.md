@@ -63,3 +63,8 @@
 * (x) Are requests to the database inputs validated?
     + (x) Do these checks include validating the user is allowed to perform the action?
 * (x) Are the messages/users/sessions stored in different databases/tables?
+
+# Privacy Checklist
+* (x) Are the Terms and Conditions and Privacy Policy given at register time?
+* (x) Are the Terms and Conditions and Privacy Policy easily accessible from the website? (e.g. footer)
+* (x) Are the Terms and Conditions and Privacy Policy easy to read and understand?
