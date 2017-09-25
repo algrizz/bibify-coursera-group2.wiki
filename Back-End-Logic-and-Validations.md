@@ -75,7 +75,7 @@ Some additional reading needed to see what's needed to prevent cookie replay att
         - The cookie has expired
         - The cookie sent doesn't match the browser/IP parameters stored in the database
     + A prompt should be given telling him the session has expired
-    + If the cookie existed
+    + If the cookie existed it should be revoked
     + He should be redirected to main and given a new anonymous cookie, which will be equivalent to the new connection described above
 
 * When a user access the app with a valid cookie
