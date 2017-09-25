@@ -21,3 +21,6 @@ It can be found in [the coursera page](https://www.coursera.org/learn/cyber-secu
 * [Back-End logic and validations](https://github.com/algrizz/bibify-coursera-group2/wiki/Back-End-Logic-and-Validations)
 * [Database Management](https://github.com/algrizz/bibify-coursera-group2/wiki/Database-Management)
 
+## Checklist
+
+* [Checklist](https://github.com/algrizz/bibify-coursera-group2/wiki/Checklists)
