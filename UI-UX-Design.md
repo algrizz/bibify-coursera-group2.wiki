@@ -19,16 +19,16 @@ This page will try to capture the overall flow in terms of user interaction with
     + Passwords should be checked to avoid weak passwords
         - The length of the password should be between 8 and 20 characters
         - It should contain special characters
-        - (We could) Give user advice as to create the password by using two common words separated by an hyphen "-" or underscore "_"
-        - (We could) Maintain a list of common passwords to check against and not accept passwords in that list
+        - (optional) Give user advice as to create the password by using two common words separated by an hyphen "-" or underscore "_"
+        - (optional) Maintain a list of common passwords to check against and not accept passwords in that list
     + A retry delay should be introduced to stop brute force attacks
         - A delay of ~ 1 second between the first three login attempts should be implemented
-        - (We could) Add an additional delay of ~ 20 seconds for the 3rd to 5th attempt
-        - (We could) Block the account after the 3rd or 5th login attempt, requiring a password reset to reactivate
+        - (optional) Add an additional delay of ~ 20 seconds for the 3rd to 5th attempt
+        - (optional) Block the account after the 3rd or 5th login attempt, requiring a password reset to reactivate
 
 * An attacker tries to reset the user's password to gain access to his account
     + The password reset should be confirmed by following the link in the mail (or other mechanism)
-    + (We could) if we have a two-factor authentication, request a code to confirm the password reset comes from a valid source
+    + (optional) if we have a two-factor authentication, request a code to confirm the password reset comes from a valid source
 
 * Attacker tries to register using an existing username to overwrite the password
     + A check should be performed to avoid this from happening
@@ -36,7 +36,7 @@ This page will try to capture the overall flow in terms of user interaction with
 * Attacker tries to perform a DDoS attack by trying to register/sign-in all usernames in a very short amount of time
     + Every connection from a browser should be assigned a sessionID token
         - The same delay should be implemented as for sign-ins but  based on this session token
-        - (We could) add additional delays based on the IP address 
+        - (optional) add additional delays based on the IP address 
 
 ## Mock-ups / Lines of thought
 
@@ -45,22 +45,22 @@ This page will try to capture the overall flow in terms of user interaction with
 ## Requirements
 
 * As a not signed-in user, I should not be able to see any messages
-    + (We could) Implement public messages (something like open-letters) so they appear even for not logged-in users
-        - (We could) to avoid bloating the main board, this public messages should be limited to N per day per user
+    + (optional) Implement public messages (something like open-letters) so they appear even for not logged-in users
+        - (optional) to avoid bloating the main board, this public messages should be limited to N per day per user
 
 * As a not signed-in user, I should not be able send messages (neither public nor private)
 
 * As a signed-in user, I should be able to see messages addressed to (or sent by) me
-    + (We could) Implement a nav-bar to filter messages as public, sent, received
+    + (optional) Implement a nav-bar to filter messages as public, sent, received
 
 * As a signed-in user, I should be able to send a message to other user
-    + (We could) Add a configuration parameter to the user's profile where he can select if he wants to accept messages from everyone or just from people in their agendas (this would mean implementing and storing agendas, which might be too much for the time we have)
+    + (optional) Add a configuration parameter to the user's profile where he can select if he wants to accept messages from everyone or just from people in their agendas (this would mean implementing and storing agendas, which might be too much for the time we have)
 
 ## Possible vulnerabilities
 
 * An attacker, not logged-in tries to read/send messages
     + A check should be performed to only allow signed-in users to request read/send messages 
-        - (We could) Add a parameter in the cookie to give attackers something to lose time on trying to modify the logged-in status in the cookie just to see it makes no difference because it is not used by the server :)
+        - (optional) Add a parameter in the cookie to give attackers something to lose time on trying to modify the logged-in status in the cookie just to see it makes no difference because it is not used by the server :)
 
 * An attacker, logged-in, tries to read messages from other user
     + The check to retrieve the messages should check username against session ID and confirm the match so this can't happen
