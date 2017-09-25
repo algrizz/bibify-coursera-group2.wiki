@@ -49,6 +49,7 @@ This page will try to capture the overall flow in terms of user interaction with
         - (optional) to avoid bloating the main board, this public messages should be limited to N per day per user
 
 * As a not signed-in user, I should not be able send messages (neither public nor private)
+    + (optional) Allow not signed-in users to read public messages
 
 * As a signed-in user, I should be able to see messages addressed to (or sent by) me
     + (optional) Implement a nav-bar to filter messages as public, sent, received
