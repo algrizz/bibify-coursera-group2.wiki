@@ -65,3 +65,18 @@ Some additional reading needed to see what's needed to prevent cookie replay att
     + The cookie should be created for the user anonymous (which has to be blacklisted from the possible users during registration)
     + The sessionID token and the user it belongs to should be stored in the non relational database. 
         - (optional) They can be protected by salting to avoid leaking session IDs, but if they are short-lived this is not that important 
+    + Alongside the sessionID, the database should contain information about the user such as browser or IP
+        - IP can be bad if the users are accessing the system through their mobile phones
+        - The attacker can use the same browser as the victim
+
+* When a user access the the app with an invalid cookie
+    + A cookie is invalid when
+        - The user signs out
+        - The cookie has expired
+        - The cookie sent doesn't match the browser/IP parameters stored in the database
+    + A prompt should be given telling him the session has expired
+    + If the cookie existed
+    + He should be redirected to main and given a new anonymous cookie, which will be equivalent to the new connection described above
+
+* When a user access the app with a valid cookie
+    + It should be redirected to mailbox.html (unless he was asking for /dbdump)
